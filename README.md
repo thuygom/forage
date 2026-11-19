@@ -2,6 +2,8 @@
 
 곰이 먹이를 찾아다니듯(forage) 웹에서 근거를 찾아 모으는 Python 프로젝트입니다. 여러 검색 API와 웹 수집기, 브라우저 자동화를 하나의 근거 수집 파이프라인으로 연결합니다. 검색 결과를 얻는 것에서 끝내지 않고, URL 유형 판별·본문 수집·출처 정규화·호출량 기록을 같은 흐름에서 처리합니다. 브라우저 조작이 필요한 페이지는 같은 저장소에 포함한 ego-browser Linux 런타임으로 수집합니다.
 
+모은 근거로 기업 보고서를 쓰는 [Digest](https://github.com/thuygom/digest)와 짝을 이룹니다. Digest에서 `DIGEST_CRAWLER_URL`을 이 서버 주소로 지정하면 JS 페이지 렌더링을 Forage에 맡기고, 같은 PostgreSQL을 쓰면 Forage가 쌓은 기사·로고 캐시를 읽습니다.
+
 ## 구조
 
 ```mermaid
