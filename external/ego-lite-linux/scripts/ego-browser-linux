@@ -1,0 +1,10 @@
+#!/usr/bin/env bash
+# Runs the built Linux bundle. Build it first: see ../README.md.
+set -euo pipefail
+ego_root="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")/.." && pwd)"
+bundle="$ego_root/package/ego-browser/dist/out/linux.js"
+if [ ! -f "$bundle" ]; then
+  echo "ego-browser-linux is not built. Run: CI=true npm --prefix $ego_root/package/ego-browser ci && npm --prefix $ego_root/package/ego-browser run build" >&2
+  exit 3
+fi
+exec "${EGO_BROWSER_NODE:-node}" "$bundle" "$@"

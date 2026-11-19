@@ -1,0 +1,114 @@
+{
+ "schema_version": "article_cluster_offline_example/v2",
+ "mode": "offline_saved_fixture",
+ "source": {
+  "table": null,
+  "description": "가상의 기사로 만든 표시용 예시",
+  "live_search_called": false,
+  "external_llm_called": false,
+  "local_sentiment_called": false,
+  "gold_labels_written": false
+ },
+ "label_proposal": {
+  "model": "none",
+  "status": "proposed",
+  "human_review_required": true,
+  "note": "표시용 예시이며 정답이 아님"
+ },
+ "article_sentiment": {
+  "status": "ok",
+  "method": "local_target_sentiment_onnx/v1",
+  "model": "koelectra-small-v3-korfinasc-tgt-int8",
+  "target_scope": "per-article saved target",
+  "item_count": 3,
+  "items_scored": 3,
+  "items_insufficient": 0,
+  "gold_labels_written": false
+ },
+ "input": {
+  "article_count": 3,
+  "identity_terms_removed": [
+   "샘플코프"
+  ],
+  "embedding_backend": "tfidf_word_char_v1",
+  "similarity_threshold": 0.3
+ },
+ "cluster_count": 2,
+ "clustered_count": 3,
+ "unclustered_count": 0,
+ "clusters": [
+  {
+   "cluster_id": "cluster-001",
+   "article_count": 2,
+   "top_terms": [
+    "신규",
+    "서비스",
+    "출시"
+   ],
+   "proposed_event_id": "batch-001-event-001",
+   "proposed_event_summary": "샘플코프 신규 서비스 출시",
+   "proposed_event_confidence": 0.9,
+   "articles": [
+    {
+     "title": "샘플코프, 신규 서비스 출시",
+     "source": "news.example",
+     "published_at": "1일 전",
+     "article_sentiment": {
+      "status": "ok",
+      "method": "local_target_sentiment_onnx/v1",
+      "model": "koelectra-small-v3-korfinasc-tgt-int8",
+      "target": "샘플코프",
+      "label": "positive",
+      "score": 0.62,
+      "confidence": 0.8,
+      "evidence_scope": "title"
+     }
+    },
+    {
+     "title": "샘플코프 새 서비스 공개…고객 지원 강화",
+     "source": "news.example",
+     "published_at": "1일 전",
+     "article_sentiment": {
+      "status": "ok",
+      "method": "local_target_sentiment_onnx/v1",
+      "model": "koelectra-small-v3-korfinasc-tgt-int8",
+      "target": "샘플코프",
+      "label": "positive",
+      "score": 0.48,
+      "confidence": 0.8,
+      "evidence_scope": "title"
+     }
+    }
+   ]
+  },
+  {
+   "cluster_id": "cluster-002",
+   "article_count": 1,
+   "top_terms": [
+    "채용",
+    "공고",
+    "개발자"
+   ],
+   "proposed_event_id": "batch-001-event-002",
+   "proposed_event_summary": "샘플코프 개발자 채용",
+   "proposed_event_confidence": 0.9,
+   "articles": [
+    {
+     "title": "샘플코프, 하반기 개발자 채용 공고",
+     "source": "news.example",
+     "published_at": "1일 전",
+     "article_sentiment": {
+      "status": "ok",
+      "method": "local_target_sentiment_onnx/v1",
+      "model": "koelectra-small-v3-korfinasc-tgt-int8",
+      "target": "샘플코프",
+      "label": "neutral",
+      "score": 0.03,
+      "confidence": 0.8,
+      "evidence_scope": "title"
+     }
+    }
+   ]
+  }
+ ]
+}
