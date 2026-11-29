@@ -1,0 +1,24 @@
+{
+  "name": "forage",
+  "owner": {
+    "name": "thuygom",
+    "url": "https://github.com/thuygom"
+  },
+  "metadata": {
+    "description": "Marketplace hosting the Forage evidence-collection plugin."
+  },
+  "plugins": [
+    {
+      "name": "forage",
+      "description": "B2B evidence collection under data governance: official search APIs and polite public-page collection, returned as source-linked evidence records.",
+      "version": "0.1.0",
+      "author": {
+        "name": "thuygom",
+        "url": "https://github.com/thuygom"
+      },
+      "source": "./",
+      "category": "productivity",
+      "homepage": "https://github.com/thuygom/forage"
+    }
+  ]
+}

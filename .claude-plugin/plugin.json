@@ -1,0 +1,12 @@
+{
+  "name": "forage",
+  "version": "0.1.0",
+  "description": "B2B evidence collection under data governance: official search APIs and polite public-page collection, returned as source-linked evidence records.",
+  "author": {
+    "name": "thuygom",
+    "url": "https://github.com/thuygom"
+  },
+  "homepage": "https://github.com/thuygom/forage",
+  "repository": "https://github.com/thuygom/forage",
+  "keywords": ["company research", "b2b", "evidence", "web search", "crawler", "data governance", "due diligence"]
+}

@@ -362,8 +362,11 @@ class WatercrawlAndStealthTest(unittest.TestCase):
 
     def test_nodriver_skips_screenshot_when_caller_only_needs_dom(self) -> None:
         StealthBrowserCrawler._ensure_import_path()
-        from stealth_browser.engines import Requirements
-        from stealth_browser.engines.nodriver_engine import NodriverEngine
+        try:
+            from stealth_browser.engines import Requirements
+            from stealth_browser.engines.nodriver_engine import NodriverEngine
+        except ModuleNotFoundError:
+            self.skipTest("optional stealth-browser engine is not installed")
 
         calls: list[bool] = []
 
