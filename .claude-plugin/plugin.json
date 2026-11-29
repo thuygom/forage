@@ -8,5 +8,14 @@
   },
   "homepage": "https://github.com/thuygom/forage",
   "repository": "https://github.com/thuygom/forage",
-  "keywords": ["company research", "b2b", "evidence", "web search", "crawler", "data governance", "due diligence"]
+  "license": "MIT",
+  "keywords": [
+    "company research",
+    "b2b",
+    "evidence",
+    "web search",
+    "crawler",
+    "data governance",
+    "due diligence"
+  ]
 }

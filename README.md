@@ -162,4 +162,7 @@ Forage는 아래 프로젝트들 위에 서 있습니다. 만든 분들께 감�
 | [Firecrawl](https://github.com/firecrawl/firecrawl), [WaterCrawl](https://github.com/watercrawl/WaterCrawl), [Apify](https://apify.com) | 키를 설정했을 때 호출하는 외부 수집 서비스입니다. 서버 코드는 포함하지 않았습니다. |
 | [TOON](https://github.com/toon-format/toon) | 수집 결과를 저장하는 형식입니다. |
 
-포함된 외부 코드의 저작권 고지는 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)에 있습니다. 검색 API, 브라우저 엔진, Python 의존성은 각자의 약관과 라이선스를 따릅니다. 최상위 프로젝트의 재배포 라이선스는 아직 지정하지 않았습니다.
+포함된 외부 코드의 저작권 고지는 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)에 있습니다. 검색 API, 브라우저 엔진, Python 의존성은 각자의 약관과 라이선스를 따릅니다. 
+## 라이선스
+
+Forage의 자체 코드는 [MIT](LICENSE)입니다. `external/ego-lite-linux/`의 ego-browser SDK(CitroLabs, MIT)와 `core/_vendor/stealth_detect.py`(Rushi, Apache-2.0)는 각 원저작자의 라이선스를 따르며, 해당 고지는 그대로 두었습니다. 선택 의존성 가운데 nodriver와 Firecrawl은 AGPL-3.0이므로, 설치하거나 서버를 직접 운영할 때는 그 조건을 확인하시기 바랍니다.
