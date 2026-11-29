@@ -96,7 +96,7 @@ Playwright 수집이 필요하면 `python -m pip install -e '.[playwright]'`와 
 | 지키는 것 | 기본 동작 | 코드 |
 | --- | --- | --- |
 | 사이트 운영자의 의사 | 요청 전에 robots.txt를 확인하고 Crawl-delay를 따릅니다. 로그인·CAPTCHA 형태의 URL은 요청하지 않습니다. | `core/politeness.py`, `core/crawlers.py` |
-| 요청 속도 | 같은 호스트에는 기본 2초, 공공기관 도메인에는 10초 간격을 두고 무작위 지연을 더합니다. 브라우저 수집기는 5초입니다. | `core/politeness.py`, `core/registry.py` |
+| 요청 속도 | 같은 호스트에는 기준 2초, 공공기관 도메인에는 기준 10초를 두고 요청마다 0.5~1.5배로 흔듭니다(2초 기준이면 1~3초). 브라우저 수집기의 기준은 5초입니다. | `core/politeness.py`, `core/registry.py` |
 | 차단 신호 | 봇 확인 페이지나 403·429·503이 두 번 이어지면 그 호스트를 10분에서 최대 6시간까지 쉬게 하고 Retry-After를 따릅니다. 10분 안에 세 호스트 이상이 막히면 우리 IP가 표시된 것으로 보고 직접 수집 전체를 15분 멈춥니다. | `core/crawl_health.py`, `core/bot_detection.py` |
 | 호출 기록 | 제공자별 호출 수와 응답의 한도 헤더를 날짜별 파일로 남깁니다. `python -m core.cli usage`로 봅니다. | `core/usage.py` |
 | 출처 | 결과를 URL, 수집 시각, 수집기, 신뢰도 근거가 담긴 `EvidenceRecord`로 정규화합니다. 검색 결과 요약은 후보 근거로만 다루고 원문 확인을 요구합니다. | `core/schema.py`, `core/registry.py` |
